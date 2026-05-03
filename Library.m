@@ -24,10 +24,16 @@ books(3).genre = 'Fantasy';
 books(3).reserve = 'ні';
 
 books(4).Name = 'The Lord of the Rings';
-books(4).autor = 'J.R.R. Tolkien';
-books(4).year = '1954';
+books(4).autor =  'J.R.R. Tolkien';
+books(4).year = '1957';
 books(4).genre = 'Fantasy';
 books(4).reserve = 'ні';
+
+books(5).Name = 'Profession';
+books(5).autor = ' Isaac Asimov';
+books(5).year = '1957';
+books(5).genre = 'Science fiction';
+books(5).reserve = 'ні';
 %-----------------------------------------------
 feedbacklibr=[];
 orderbooks=[];
